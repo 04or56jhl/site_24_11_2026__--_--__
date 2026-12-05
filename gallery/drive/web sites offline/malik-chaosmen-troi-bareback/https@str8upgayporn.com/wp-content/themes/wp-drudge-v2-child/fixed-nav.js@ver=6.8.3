@@ -1,0 +1,18 @@
+       jQuery(window).bind('scroll', function() {
+         if (jQuery(window).scrollTop() > 400) {
+             jQuery('#menu-topmenu').addClass("f-nav");
+             jQuery('#logo-or-name').addClass("f-nav");
+             jQuery('#header').addClass("f-nav");
+             jQuery('#search-2').addClass("f-nav");
+             jQuery('#search-3').addClass("f-nav");
+             
+         }
+          else {
+             jQuery('#menu-topmenu').removeClass("f-nav");
+             jQuery('#logo-or-name').removeClass("f-nav");
+             jQuery('#header').removeClass("f-nav");
+             jQuery('#search-2').removeClass("f-nav");
+             jQuery('#search-3').removeClass("f-nav");
+         }
+
+    });

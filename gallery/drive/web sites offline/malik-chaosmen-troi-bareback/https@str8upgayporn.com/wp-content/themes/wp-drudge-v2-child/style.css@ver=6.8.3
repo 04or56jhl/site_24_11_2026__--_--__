@@ -1,0 +1,272 @@
+/*
+Theme Name:     wp-drudge-v2-child
+Description:    
+Author:         admin
+Template:       wp-drudge-v2
+
+(optional values you can add: Theme URI, Author URI, Version, License, License URI, Tags, Text Domain)
+*/
+
+@import url('../../../../https@fonts.googleapis.com/css@family=Oswald');
+
+#single-col .link-col {
+    width: 100% !important;
+}
+.spacing-tight #header {
+    padding-left: 0;
+    padding-right: 0;
+}
+#logo-or-name img {
+margin: 0 auto;
+    max-width: 80% !important;
+    max-width: calc(100% - 40px) !important;
+}
+.spacing-tight .navigation {
+    margin: 0 auto;
+    float: none;
+    text-align: center;
+}
+
+#menu-topmenu{
+	background: #fff;
+	border-bottom: 3px solid #ccc;
+	border-top: 3px solid #ccc;
+	 padding-left: 10px;
+	 margin: auto;
+    max-width: 100%;
+    width: 920px;
+    padding-bottom: 0px;
+    padding-top: 0px;
+    margin-top: 0px;
+    margin-bottom: 25px;
+}
+#menu-topmenu li a {
+	font-family: 'Oswald', sans-serif;
+	text-transform: uppercase;
+	color: #030303;
+	padding: 5px 16px 0px 16px;
+	font-size: 23px;
+	  
+}
+#menu-topmenu li li {
+	display: block;
+	text-align: left;
+	  
+}
+
+#menu-topmenu li:hover a{
+	color: #C42123;
+}
+#menu-topmenu li:hover .sub-menu a{
+	color: #030303;
+}
+#menu-topmenu .sub-menu li:hover a{
+	color: #C42123;
+}
+.sub-menu{
+	display: none;
+}
+li:hover .sub-menu{
+	display: block;
+	position: absolute;
+	background: white;
+	border-bottom: 4px solid #C42123;
+	padding: 0 10px 5px 10px;
+	z-index: 2;
+}
+#logo-or-name.f-nav img {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 200px;
+    z-index: 3;
+    padding: 3px 10px 2px 10px;
+    background: #fff;
+}
+.spacing-tight #header.f-nav {
+   padding-bottom: 225px;
+}
+#menu-topmenu.f-nav {
+	border-top:none;
+    padding: 6px 0;
+    padding-left: 240px;
+    text-align: left;
+    position: fixed;
+    top: 0;
+  
+    z-index: 2;
+    left: 0;
+    right: 0;
+    width: auto;
+    /**
+    background: #030303;
+    border-bottom: 2px solid #C42123;**/
+}
+#menu-topmenu.f-nav li a {
+	/**color: #fff;**/
+	
+}
+.twitter-menu a{
+	text-indent: -9999px;
+    background: url(img/twitter.png) center center !important;
+    background-repeat: no-repeat !important;
+    width: 25px;
+}
+#drudge-column-posts-2 h2.widget-head a {
+    background: url(img/1.png) center center no-repeat !important;
+    background-size: contain !important;
+    padding-bottom: 50px !important;
+}
+#drudge-column-posts-3 h2.widget-head a {
+    background: url(img/2.png) center center no-repeat !important;
+    background-size: contain !important;
+    padding-bottom: 50px !important;
+}
+#drudge-column-posts-4 h2.widget-head{
+    background: url(img/3.png) center center no-repeat !important;
+    background-size: contain !important;
+    padding-bottom: 50px !important;
+}
+body.category-str8updaily h1
+{
+    background: url(img/archive.png) center center no-repeat !important;
+    background-size: contain !important;
+    padding-bottom: 70px !important;
+    width: 540px !important;
+    margin: 0 auto !important;
+    max-width: 100%;
+}
+
+.link-col a.readmore{
+	font-family: 'Oswald', sans-serif;
+	text-transform: uppercase;
+	font-size: 28px;
+	color: #c42123;
+	text-align: center;
+	display: block;
+	font-weight: 700;
+}
+.link-col a.readmore:hover{
+	color: #ccc
+}
+
+
+
+.image-wrap{
+	margin: 0 auto;
+	width: 540px !important;
+}
+.image-wrap img{
+	width: 100%;
+	height: auto;
+}
+.site-top-ad {
+    overflow: hidden;
+}
+@media screen and (max-width: 1185px) {
+	#menu-topmenu.f-nav li a {
+	padding: 5px 10px 0px 0px;
+	font-size: 18px;
+	  
+}
+}
+@media screen and (min-width: 985px) {
+#sidebar-col #search-2 #searchform,#sidebar-col #search-3 #searchform {
+    padding: 0;
+}	
+#search-2, #search-3 {
+	position: fixed;
+	top: 0;
+	right: 0;
+	z-index: 4;
+	padding: 7px 0px 7px 7px;
+	background:rgba(255, 255, 255, 0.69);
+}
+#search-2 label, #search-3 label{
+
+font-family: 'Oswald', sans-serif;
+	text-transform: uppercase;
+	font-size: 18px;
+	display: none;
+    }
+#search-2 input#s, #search-3 input#s{
+height: 20px;
+    top: -4px;
+    position: relative;
+    display: inline-block;
+    margin: 0 4px;
+    }
+#search-2 #searchsubmit, #search-3 #searchsubmit  {    
+	background: url(img/search3.svg) #C42123;
+    border: none;
+    box-shadow: none;
+    font-family: 'Oswald', sans-serif;
+	text-transform: uppercase;
+	font-size: 18px;
+    border-radius: 0;
+    padding: 0;
+    width: 30px;
+    width: 30px;
+     color: transparent;
+     text-shadow: none;
+    } 
+#search-2.f-nav, #search-3.f-nav {
+background: none;
+}
+
+#search-2.f-nav label, #search-3.f-nav label{
+color: #fff;
+font-family: 'Oswald', sans-serif;
+	text-transform: uppercase;
+	font-size: 18px;
+    }
+  
+ #search-2.f-nav #searchsubmit:hover, #search-3.f-nav #searchsubmit:hover{
+	 background: #C42123;
+ }    
+    }
+
+
+@media screen and (max-width: 640px) {
+	
+#menu-topmenu li a {
+	padding: 5px 10px 0px 0px;
+	font-size: 18px;
+	  
+}
+#logo-or-name.f-nav img {
+    position: relative;
+    left: 0;
+    top: 0;
+    width: auto;
+    z-index: 3;
+    padding: 0;
+}
+.spacing-tight #header.f-nav {
+   padding-bottom: 0px;
+}
+#menu-topmenu.f-nav {
+    padding: 6px 0;
+    padding-left: 0px;
+    text-align: center;
+    position: relative;
+    top: 0;
+    background: #ddd;
+    z-index: 2;
+    left: 0;
+    right: 0;
+    border-bottom: none;
+}
+#menu-topmenu.f-nav li a {
+	color: #030303;
+}
+#drudge-column-posts-4 h2.widget-head, #drudge-column-posts-3 h2.widget-head a, #drudge-column-posts-2 h2.widget-head a{
+	padding-bottom: 0px !important;
+}
+#drudge-column-posts-4 h2.widget-head, #drudge-column-posts-3 h2.widget-head, #drudge-column-posts-2 h2.widget-head{
+	margin-bottom: 0 !important;
+}
+
+
+}
+
